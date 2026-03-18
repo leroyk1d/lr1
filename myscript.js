@@ -1,0 +1,1 @@
+document.write("<h2>А це зовнішній JavaScript!</h2>");

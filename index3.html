@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Завдання 3 - Взаємодія</title>
+</head>
+<body>
+    <script>
+        // 1. Alert - просто повідомлення
+        alert("Привіт! Це модальне вікно alert.");
+
+        // 2. Prompt - вікно з полем введення
+        let name = prompt("Як вас звати?", "Гість");
+        document.write("Привіт, " + name + "!<br>");
+
+        // 3. Confirm - вікно з вибором (ОК/Скасувати)
+        let isReady = confirm("Ви готові продовжити роботу?");
+        if (isReady) {
+            alert("Тоді починаємо!");
+        } else {
+            alert("Шкода, повертайтеся пізніше.");
+        }
+    </script>
+</body>
+</html>

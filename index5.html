@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title id="page-title">Самостійна робота</title>
+    
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; padding: 30px; line-height: 1.6; }
+        footer { margin-top: 60px; padding: 20px; background: #f4f4f4; border-radius: 8px; }
+        .js-info { color: #2c3e50; font-style: italic; border-left: 4px solid #3498db; padding-left: 15px; }
+    </style>
+</head>
+<body>
+
+    <h1>Самостійна робота</h1>
+    <p>Ця сторінка демонструє роботу базових скриптів JavaScript.</p>
+
+    <footer id="dev-section"></footer>
+
+    <script>
+       
+        alert("Вітаємо на сторінці самостійної роботи!");
+
+      
+        let d = new Date();
+        document.title = "Дата: " + d.toLocaleDateString() + " — " + document.title;
+
+        
+        let devFooter = document.getElementById("dev-section");
+        devFooter.innerHTML = "<strong>Розробник:</strong> Хільченко Євгеній Олександрович, група КН23";
+
+   
+        let currentTime = d.toLocaleTimeString();
+        document.write("<div class='js-info'>");
+        document.write("<p>Скрипт завантажено о: " + currentTime + "</p>");
+        
+   
+        let days = ["Неділя", "Понеділок", "Вівторок", "Середа", "Четвер", "П'ятниця", "Субота"];
+        document.write("<p>Сьогодні " + days[d.getDay()] + ". Бажаємо успіхів!</p>");
+        document.write("</div>");
+    </script>
+
+</body>
+</html>
